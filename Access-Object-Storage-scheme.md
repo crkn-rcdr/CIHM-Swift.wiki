@@ -5,17 +5,19 @@ The preservation-access platform split means that the generation and maniuplatio
 CIHM::Smelter will accept access deposit requests from a queue, retrieve the relevant data from the preservation platform, split and manipulate preservation METS records, and store the results in Swift using the following scheme.
 
 * /v1/access/metadata/$collection
-  * /dmdMARC.xml (do we store collection (i.e. series) descriptive metadata in MARC?)
+  * /dmdMARC.xml
   * /dmdDC.xml
 * /v1/access/metadata/$manifest
   * /dmdMARC.xml
   * /dmdDC.xml
   * /dmdISSUEINFO.xml
+  * /dmdPARL.json
 * /v1/access/metadata/$canvas
   * /ocrALTO.xml
   * /ocrTXTMAP.xml
-* /v1/access/image/$image.$ext
+  * /dmdHERITAGE.json
+* /v1/access/files/$file.$ext
 
 Couch databases for collections, manifests, and canvases will be populated with the required information to link these objects together.
 
-$collection, $manifest, $canvas, and $image are [noids](https://metacpan.org/pod/distribution/Noid/noid), with an exact scheme for generating them that has yet to be decided.
+$collection, $manifest, $canvas. $file are [noids](https://metacpan.org/pod/distribution/Noid/noid), with an exact scheme for generating them that has yet to be decided.

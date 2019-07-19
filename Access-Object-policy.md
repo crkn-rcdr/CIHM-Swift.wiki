@@ -1,3 +1,5 @@
+Discussion for this topic can be found [here](https://github.com/crkn-rcdr/CIHM-Swift/issues/2).
+
 # Access Object policy
 
 One of the purposes of the preservation-access split is to allow for an abstract, conceptual layer for the objects being described and viewed using our public interfaces. A preservation object is created when a digital representation of a physical thing is ingested; an access object is created when an entry is added to a catalogue. If the conceptual "library" layer, the one primarily interacted with by the public, serves most needs, a concrete "archive" layer is needed underneath to serve the rest (largely, permanence). The abstract layer can be thought of as a pointer to the concrete layer:
